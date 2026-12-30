@@ -13,7 +13,7 @@ The manual must be served from the same site as the Register (tdavismph.github.i
 
 ## Status
 
-Version 0.1, for SILVER Register build NM 0.8.1 or later. 11 of 42 lessons are built:
+Version 0.1, for SILVER Register build NM 0.8.1 or later. 11 of 45 lessons are built:
 
 | Lesson | For | Teaches |
 |---|---|---|
@@ -29,7 +29,7 @@ Version 0.1, for SILVER Register build NM 0.8.1 or later. 11 of 42 lessons are b
 | C.1 When a patient stops volunteer visits | Clinic staff | The To do card and the notices |
 | 5.1 The pulse survey | Administrator | Writing and starting a question |
 
-The other 31 are planned and appear in the list of lessons and in `outline.html`.
+The other 34 are planned and appear in the list of lessons and in `outline.html`.
 
 ## Differences from the CMD and MCH manuals
 
