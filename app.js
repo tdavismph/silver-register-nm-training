@@ -33,8 +33,10 @@ const R={ok:true,
     for(let i=0;i<120;i++){await new Promise(r=>setTimeout(r,250));try{const w=f.contentWindow;if(w.__old)continue;if(w.eval('typeof S!=="undefined"&&typeof UI!=="undefined"&&typeof IX!=="undefined"&&S.p.length>0&&!!IX.w[UI.who]&&typeof pulseNow==="function"&&document.getElementById("app").children.length>0')){R.hook();return true;}}catch(e){if(e&&e.name==="SecurityError"){R.ok=false;break;}}}
     regMsg(R.ok?"The Register did not open. Check the connection and touch \"Start this lesson again\".":"This page cannot see into the Register here. The training works when both are opened from the project's website.");return false;},
   role(id){return R.ev('(()=>{const s=document.getElementById("role");s.value='+JSON.stringify(id)+';s.dispatchEvent(new Event("change",{bubbles:true}));return UI.who})()');},
-  show(sel){try{const d=FR().contentWindow.document,e=d.querySelector(sel);if(!e)return false;e.scrollIntoView({block:"center",behavior:"smooth"});const o=e.style.outline,f=e.style.outlineOffset;e.style.outline="4px solid #e39b2d";e.style.outlineOffset="3px";setTimeout(()=>{try{e.style.outline=o;e.style.outlineOffset=f;}catch(x){}},2600);return true;}catch(e){return false;}},
-  hook(){try{const d=FR().contentWindow.document;if(d.__hooked)return;d.__hooked=1;d.addEventListener("click",onRegClick,true);}catch(e){}}};
+  show(sel){try{const d=FR().contentWindow.document,e=d.querySelector(sel);if(!e)return false;R.hook();e.scrollIntoView({block:"center",behavior:"smooth"});const o=e.style.outline,f=e.style.outlineOffset;e.style.outline="4px solid #e39b2d";e.style.outlineOffset="3px";setTimeout(()=>{try{e.style.outline=o;e.style.outlineOffset=f;}catch(x){}},2600);return true;}catch(e){return false;}},
+  hook(){try{const d=FR().contentWindow.document;if(d.__hooked)return;d.__hooked=1;d.addEventListener("click",onRegClick,true);
+    /* In the pane the Register's title bar scrolls with the page. Fixed at the top, it covers half of a phone's pane and hides what "Show me where" points to. */
+    const st=d.createElement("style");st.textContent=".bar{position:static!important}";d.head.appendChild(st);}catch(e){}}};
 function regMsg(t){const e=$("#regmsg");e.textContent=t||"";e.style.display=t?"block":"none";}
 
 /* ---------- running a lesson ---------- */
