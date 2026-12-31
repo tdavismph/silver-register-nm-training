@@ -5,7 +5,7 @@ An interactive training manual for the [SILVER Register: New Mexico](https://tda
 It works the way the CMD Register Training and the MCH Register Training do, and its engine was adapted from the CMD one.
 
 - `index.html`, `app.css`, `app.js`: the manual.
-- `lessons.js`: the course. A lesson with `steps` is built; one without is listed as "being written". `lessons2.js` holds lessons 2.6 to 2.14 and replaces their planned entries.
+- `lessons.js`: the course. A lesson with `steps` is built; one without is listed as "being written". `lessons2.js` holds lessons 2.6 to 2.14, and `lessons3.js` holds Parts 3, 4, C, 5 and E; each replaces the planned entries of `lessons.js`.
 - `outline.html`: the outline of all the lessons, drawn from `lessons.js`, so it always matches the course.
 - `tests/replay.js`: replays every built lesson in a browser, at desktop and phone widths, and reports any step the manual does not accept.
 
@@ -13,7 +13,7 @@ The manual must be served from the same site as the Register (tdavismph.github.i
 
 ## Status
 
-Version 0.2, for SILVER Register build NM 0.8.1 or later. 20 of 45 lessons are built. Part 2, the volunteer visitor's, is complete:
+Version 0.3, for SILVER Register build NM 0.8.2 or later. All 45 lessons are built, about 7 hours 50 minutes of training in all. The table shows Parts 1 and 2 and the first lessons of the other parts; `outline.html` lists every lesson.
 
 | Lesson | For | Teaches |
 |---|---|---|
@@ -38,7 +38,15 @@ Version 0.2, for SILVER Register build NM 0.8.1 or later. 20 of 45 lessons are b
 | C.1 When a patient stops volunteer visits | Clinic staff | The To do card and the notices |
 | 5.1 The pulse survey | Administrator | Writing and starting a question |
 
-The other 25 are planned and appear in the list of lessons and in `outline.html`.
+The lessons added in version 0.3:
+
+- **Part 3, volunteer coordinator:** 3.3 the monthly Care Group meeting, 3.4 the work list for the handyman teams, 3.5 entering a paper form, 3.6 Care Groups compared and the map, 3.7 the coordinator check.
+- **Part 4, CHW:** 4.1 Today and My patients, 4.2 a home visit in an episode, 4.3 the time log and what can be billed, 4.4 a barrier found at a visit, 4.5 ending an episode and the handoff, 4.6 the CHW check.
+- **Part C, clinic staff:** C.2 the referral checklist, C.3 routing, C.4 barriers to review and flags from volunteers, C.5 billing for Medicare and New Mexico Medicaid.
+- **Part 5, Administrator:** 5.2 settings, 5.3 workers, 5.4 reports and the share of CHW cost covered, 5.5 the household survey, 5.6 tablets and records waiting to upload.
+- **Part E, Enumerators:** E.1 at the door, E.2 call-backs, refusals and empty houses, E.3 how to treat the person you interview, E.4 a survey interview, E.5 a very high reading during the survey.
+
+Wording about billing rules, clinical thresholds and what to say to a person follows the Register, where those lines are marked as drafts for clinical and billing review. The lessons should be reviewed with them.
 
 ## Differences from the CMD and MCH manuals
 
